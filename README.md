@@ -1,4 +1,6 @@
 # SENTINEL Washington Real Estate MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cheadlee10-sentinel-mcp-392f05e9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cheadlee10-sentinel-mcp-392f05e9)
+
 
 Source-dated Washington property evidence and transaction math for software and
 compatible AI assistants. One REST and MCP service combines supported county
